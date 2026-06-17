@@ -20,11 +20,11 @@
         "drupal/adminimal_theme": "^1.7",
         "drupal/asset_injector": "^2.10",
         "drupal/auto_entitylabel": "^3.0@beta",
-        "drupal/bootstrap": "^3.24",
+        "drupal/bootstrap": "^3.27",
         "drupal/colorbox": "^2.0",
-        "drupal/core-composer-scaffold": "9.5.11",
-        "drupal/core-project-message": "9.5.11",
-        "drupal/core-recommended": "9.5.11",
+        "drupal/core-composer-scaffold": "10.0.0",
+        "drupal/core-project-message": "10.0.0",
+        "drupal/core-recommended": "10.0.0",
         "drupal/crop": "^2.2",
         "drupal/ctools": "^3.8",
         "drupal/ctools_entity_mask": "^3.9",
@@ -43,9 +43,9 @@
         "drupal/token": "^1.10",
         "drupal/twig_tweak": "^3.2",
         "drupal/unique_field_ajax": "^2.2",
-        "drupal/upgrade_status": "^3.18",
+        "drupal/upgrade_status": "^4.3",
         "drupal/views_infinite_scroll": "^2.0",
-        "drush/drush": "^10.6"
+        "drush/drush": "^11"
     },
     "conflict": {
         "drupal/drupal": "*"
